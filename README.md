@@ -14,7 +14,18 @@
 
 写一点代码，收集一点快乐。
 
-<sub>JavaScript &nbsp; / &nbsp; Python &nbsp; / &nbsp; Plugins &amp; Bots</sub>
+<p>
+  <a href="https://github.com/RainFoam0693?tab=followers"><img alt="Followers" src="https://img.shields.io/github/followers/RainFoam0693?style=flat-square&amp;label=Followers&amp;labelColor=263650&amp;color=94B5D7" /></a>
+  <a href="https://github.com/RainFoam0693?tab=repositories"><img alt="Explore My Projects" src="https://img.shields.io/badge/Explore-My_Projects-94B5D7?style=flat-square&amp;labelColor=263650" /></a>
+</p>
+
+<p>
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-263650?style=flat-square&amp;logo=javascript&amp;logoColor=F7DF1E" />
+  <img alt="HTML5" src="https://img.shields.io/badge/HTML5-263650?style=flat-square&amp;logo=html5&amp;logoColor=E34F26" />
+  <img alt="CSS" src="https://img.shields.io/badge/CSS-263650?style=flat-square&amp;logo=css&amp;logoColor=94B5D7" />
+  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-263650?style=flat-square&amp;logo=nodedotjs&amp;logoColor=5FA04E" />
+  <img alt="Python" src="https://img.shields.io/badge/Python-263650?style=flat-square&amp;logo=python&amp;logoColor=94B5D7" />
+</p>
 
 <br /><br />
 
